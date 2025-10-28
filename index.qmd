@@ -6,14 +6,18 @@ about:
   image: img/profile.png
 ---
 
-:::{#me}
-
+::: {#me}
 ## Goals
+
+make this website work
 
 ## Education
 
+high school diploma
+
 ## Experience
 
+job
 :::
 
 Thanks for checking out my web site!
