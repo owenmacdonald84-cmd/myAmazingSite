@@ -3,21 +3,21 @@ title: "About Me"
 about:
   id: me
   template: broadside
-  image: img/profile.png
+  image: img/IMG_4238.jpg
 ---
 
 ::: {#me}
 ## Goals
 
-make this website work
+My goals are to rob a bank in Gotham City. Take Control of Arkham City, and live a peaceful life in the countryside.
 
 ## Education
 
-high school diploma
+I graduated high school in 2022 and received a diploma. In 2026 I will graduate from The University of New Hampshire with a degree in Biomedical Science; Medical and Veterinary Science.
 
 ## Experience
 
-job
+I have worked as a bank robber, EMT, Cake Decorator, Assistant manager of a retail chain, a host at a rage room.
 :::
 
 Thanks for checking out my web site!
